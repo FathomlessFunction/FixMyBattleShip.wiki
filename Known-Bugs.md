@@ -19,5 +19,5 @@
 * FIXME - GameResources.vb - magic numbers in delay times. 100, 500, 1500. ?
 * FIXME - HighScoreController.vb - line 118 - incorrectly tabbed.
 * FIXME - UtilityFunctions.vb - line 229 - magic numbers
-
+* FIXME - GameController.vb - line 107 - parameter args not being used. Should be removed from function parameters. Mentioned in function's comments.
 
