@@ -21,4 +21,5 @@
 * FIXME - UtilityFunctions.vb - line 229 - magic numbers
 * FIXME - GameController.vb - line 107 - parameter args not being used. Should be removed from function parameters. Mentioned in function's comments.
 * UNSURE - UtilityFunctions - line 121 - commented out code, which will draw ships onto the grid. This either needs to be deleted or un-commented out. Perhaps it was for testing?
+* FIXME - UtilityFunctions - line 211 - magic numbers on DrawFramerate. Also unsure if they are the correct magic numbers given that the display looks odd, and has an unclosed bracket.
 
