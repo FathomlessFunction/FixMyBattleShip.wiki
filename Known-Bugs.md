@@ -18,6 +18,6 @@
 * UNSURE - GameResources.vb - line 185 + 192 - commented out code
 * FIXME - GameResources.vb - magic numbers in delay times. 100, 500, 1500. ?
 * FIXME - HighScoreController.vb - line 118 - incorrectly tabbed.
-* FIXME - UtilityFunctions.vb - line 229 - magin numbers
+* FIXME - UtilityFunctions.vb - line 229 - magic numbers
 
 
