@@ -4,3 +4,16 @@
 * UNSURE - music is reasonably unsettling
 
 * FIXME - MenuController.vb - line 95 - for is incorrectly tabbed.
+
+EndingGameController.vb - magic number at line 22
+DeploymentController.vb - line 131 - obsolete if statement, with commented out code
+DeploymentController.vb - line 117 - commented out code
+DeploymentController.vb - line 146 - commented out code - do we still need obsolete non-bitmap code?
+EndingGameController.vb - line 22 - magic number
+BUG - GameController.vb - line 79 - if AIOption is not hard or medium, will default to HARD, not EASY.
+FIXME - GameLogic.vb - line 4- magic numbers
+BUG - GameResources.vb - line 43 - Siren.wav not being found - this is the line that loads that file.
+FIXME - GameResources.vb - line 116 - magic numbers
+UNSURE - GameResources.vb - line 185 + 192 - commented out code
+FIXME - GameResources.vb - magic numbers in delay times. 100, 500, 1500. ?
+
