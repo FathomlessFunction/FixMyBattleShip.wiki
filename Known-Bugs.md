@@ -1,5 +1,6 @@
 * BUG - clicking on an empty square to place ship places ship 3 tiles lower than where clicked.
 * BUG- rotating ship button doesn’t work
+* BUG- Name field for highscore is only 2 char long, cant see first char after typing 3
 * UNSURE - FPS printed at the bottom right looks like “FPS: (759.5,  3”, this looks incorrect.
 * UNSURE - music is reasonably unsettling
 * FUNCTIONAL - Classic battleship rules allow for (1) two space ship, (2) three space ships, (1) four space ship and (1) five space ship. The current implementation includes a one space ship and only (1) three space ship.
