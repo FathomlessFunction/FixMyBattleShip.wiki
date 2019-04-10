@@ -1,3 +1,4 @@
+* BUG - in game setup screen, clicking the button with the arrow pointing up does not highlight it correctly. Also these buttons do not seem to be functioning correctly.
 * BUG - clicking on an empty square to place ship places ship 3 tiles lower than where clicked.
 * BUG- rotating ship button doesn’t work
 * BUG- Name field for highscore is only 2 char long, cant see first char after typing 3
