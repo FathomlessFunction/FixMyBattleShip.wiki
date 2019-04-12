@@ -1,3 +1,4 @@
 - Multiplayer
 - Salvo Mode
 - Russian Mode
+- Less Bad Music
