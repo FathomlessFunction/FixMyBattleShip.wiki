@@ -1,4 +1,4 @@
-- Multiplayer
-- Salvo Mode
-- Russian Mode
-- Less Bad Music
+- 1 -Multiplayer
+- 2 -Salvo Mode
+- 3 -Russian Mode
+- 4 -Less Bad Music
