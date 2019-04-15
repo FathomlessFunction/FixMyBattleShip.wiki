@@ -24,5 +24,5 @@
 * 22 - FIXME - GameController.vb - line 107 - parameter args not being used. Should be removed from function parameters. Mentioned in function's comments.
 * 23 - UNSURE - UtilityFunctions - line 121 - commented out code, which will draw ships onto the grid. This either needs to be deleted or un-commented out. Perhaps it was for testing?
 * 24 - FIXME - UtilityFunctions - line 211 - magic numbers on DrawFramerate. Also unsure if they are the correct magic numbers given that the display looks odd, and has an unclosed bracket.
-* 25
+* 25 - Bug - Small ship position doesn't save
 * 26 - Bug - random button looks like it should exist but isn't drawn.
