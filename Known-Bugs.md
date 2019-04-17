@@ -25,4 +25,5 @@
 * 23 - UNSURE - UtilityFunctions - line 121 - commented out code, which will draw ships onto the grid. This either needs to be deleted or un-commented out. Perhaps it was for testing?
 * 24 - FIXME - UtilityFunctions - line 211 - magic numbers on DrawFramerate. Also unsure if they are the correct magic numbers given that the display looks odd, and has an unclosed bracket.
 * 25 - Bug - Small ship position doesn't save
-* 26 - Bug - random button looks like it should exist but isn't drawn.
+* 26 - NotABug - random button looks like it should exist but isn't drawn. (random button was what we thought was the rotate button. There is no bug here)
+* 26 Bug - If you fire at a grid place that you have already fired at, the game stops you from shooting and say "you have already attacked [coordinates]!", but the "shots" counter keeps going up.
