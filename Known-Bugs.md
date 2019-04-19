@@ -12,7 +12,7 @@
 * 10 - DeploymentController.vb - line 131 - obsolete if statement, with commented out code
 * 11 - DeploymentController.vb - line 117 - commented out code
 * 12 - DeploymentController.vb - line 146 - commented out code - do we still need obsolete non-bitmap code?
-* 13 - EndingGameController.vb - line 22 - magic number
+* 13 - EndingGameController.cs - Unused references and bad variable name
 * 14 - BUG - GameController.vb - line 79 - if AIOption is not hard or medium, will default to HARD, not EASY.
 * 15 - FIXME - GameLogic.vb - line 4- magic numbers
 * 16 - BUG - GameResources.vb - line 43 - Siren.wav not being found - this is the line that loads that file.
